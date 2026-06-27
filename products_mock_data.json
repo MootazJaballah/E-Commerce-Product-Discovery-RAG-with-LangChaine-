@@ -1,0 +1,428 @@
+[
+    {
+        "id": 1,
+        "product_name": "Pure Vegan Pea Protein",
+        "category": "Plant Protein",
+        "features": [
+            "Vegan",
+            "Sugar-Free",
+            "High Protein"
+        ],
+        "price": 34.99,
+        "reviews": [
+            "Great taste and blends smoothly. Perfect for my post-workout shake!",
+            "Love that it's completely sugar-free and doesn't cause bloating."
+        ]
+    },
+    {
+        "id": 2,
+        "product_name": "Premium Arctic Omega-3",
+        "category": "Omega-3",
+        "features": [
+            "Heart Health",
+            "Gluten-Free",
+            "Non-GMO"
+        ],
+        "price": 24.5,
+        "reviews": [
+            "No fishy aftertaste at all. Highly recommend this brand.",
+            "My joint pain has noticeably decreased after two weeks."
+        ]
+    },
+    {
+        "id": 3,
+        "product_name": "Daily Electrolyte Mineral Blend",
+        "category": "Mineral Blend",
+        "features": [
+            "Hydration Boost",
+            "Sugar-Free",
+            "Keto-Friendly"
+        ],
+        "price": 19.99,
+        "reviews": [
+            "Used it during my marathon training and it was amazing for preventing cramps!",
+            "Refreshing flavor without any artificial sweetness."
+        ]
+    },
+    {
+        "id": 4,
+        "product_name": "Organic Wheatgrass Superfood Powder",
+        "category": "Superfoods",
+        "features": [
+            "Organic",
+            "Detoxifying",
+            "Vegan"
+        ],
+        "price": 28.0,
+        "reviews": [
+            "Provides a natural energy boost in the morning. Mixes well with juice."
+        ]
+    },
+    {
+        "id": 5,
+        "product_name": "Keto Pre-Workout Energy Blast",
+        "category": "Pre-Workout",
+        "features": [
+            "Energy Booster",
+            "Zero Carbs",
+            "Focus Enhanced"
+        ],
+        "price": 39.95,
+        "reviews": [
+            "Gives me explosive energy for heavy lifting without the crash.",
+            "The sour apple flavor is delicious."
+        ]
+    },
+    {
+        "id": 6,
+        "product_name": "Organic Ashwagandha Capsules",
+        "category": "Herbal Supplements",
+        "features": [
+            "Stress Relief",
+            "Organic",
+            "Vegan"
+        ],
+        "price": 15.99,
+        "reviews": [
+            "Helps me stay calm during stressful workdays.",
+            "Improved my sleep quality drastically."
+        ]
+    },
+    {
+        "id": 7,
+        "product_name": "Multi-Vitamin Complex for Men",
+        "category": "Vitamins",
+        "features": [
+            "Immune Support",
+            "Gluten-Free",
+            "Daily Essentials"
+        ],
+        "price": 22.0,
+        "reviews": [
+            "Very comprehensive formula. Feel much more energetic."
+        ]
+    },
+    {
+        "id": 8,
+        "product_name": "Plant-Based Soy Protein (Vanilla)",
+        "category": "Plant Protein",
+        "features": [
+            "Vegan",
+            "Dairy-Free",
+            "High Fiber"
+        ],
+        "price": 29.99,
+        "reviews": [
+            "Excellent dairy alternative. The vanilla flavor is spot on."
+        ]
+    },
+    {
+        "id": 9,
+        "product_name": "Ultra Pure Fish Oil Softgels",
+        "category": "Omega-3",
+        "features": [
+            "Cognitive Support",
+            "Non-GMO",
+            "High Potency"
+        ],
+        "price": 26.5,
+        "reviews": [
+            "Great for brain fog. I feel sharper during the day."
+        ]
+    },
+    {
+        "id": 10,
+        "product_name": "Zinc & Magnesium Night Blend",
+        "category": "Mineral Blend",
+        "features": [
+            "Muscle Recovery",
+            "Sugar-Free",
+            "Sleep Aid"
+        ],
+        "price": 18.5,
+        "reviews": [
+            "Perfect for overnight muscle recovery after intense leg days.",
+            "Woke up feeling fully refreshed and less sore."
+        ]
+    },
+    {
+        "id": 11,
+        "product_name": "Clean Energy B-Complex",
+        "category": "Vitamins",
+        "features": [
+            "Metabolism Boost",
+            "Vegan",
+            "Energy Booster"
+        ],
+        "price": 14.99,
+        "reviews": [
+            "No more afternoon slumps since I started taking these."
+        ]
+    },
+    {
+        "id": 12,
+        "product_name": "Organic Spirulina Tablets",
+        "category": "Superfoods",
+        "features": [
+            "Organic",
+            "Rich in Iron",
+            "Vegan"
+        ],
+        "price": 21.0,
+        "reviews": [
+            "An easy way to get your daily greens. High quality product."
+        ]
+    },
+    {
+        "id": 13,
+        "product_name": "Nitro Pump Pre-Workout",
+        "category": "Pre-Workout",
+        "features": [
+            "Muscle Pump",
+            "Sugar-Free",
+            "High Caffeine"
+        ],
+        "price": 42.99,
+        "reviews": [
+            "The vascular pumps are insane. Best pre-workout on the market."
+        ]
+    },
+    {
+        "id": 14,
+        "product_name": "Hemp Seed Protein Powder",
+        "category": "Plant Protein",
+        "features": [
+            "Vegan",
+            "Organic",
+            "Omega Rich"
+        ],
+        "price": 31.5,
+        "reviews": [
+            "Nutty flavor that goes perfectly with oatmeal or nut milk."
+        ]
+    },
+    {
+        "id": 15,
+        "product_name": "Krill Oil Antioxidant Complex",
+        "category": "Omega-3",
+        "features": [
+            "Eco-Harvested",
+            "Astaxanthin Rich",
+            "Heart Health"
+        ],
+        "price": 35.0,
+        "reviews": [
+            "Smaller pills than regular fish oil, much easier to swallow."
+        ]
+    },
+    {
+        "id": 16,
+        "product_name": "Hydration Mineral Salts",
+        "category": "Mineral Blend",
+        "features": [
+            "Fast Hydration",
+            "Keto-Friendly",
+            "Gluten-Free"
+        ],
+        "price": 17.99,
+        "reviews": [
+            "Keeps me hydrated during long hot summer bike rides."
+        ]
+    },
+    {
+        "id": 17,
+        "product_name": "Vitamin C Immune Shield",
+        "category": "Vitamins",
+        "features": [
+            "Antioxidant",
+            "Sugar-Free",
+            "Immune Support"
+        ],
+        "price": 12.99,
+        "reviews": [
+            "Great during flu season. Haven't caught a cold since using it."
+        ]
+    },
+    {
+        "id": 18,
+        "product_name": "Ceremonial Matcha Green Tea Powder",
+        "category": "Superfoods",
+        "features": [
+            "Organic",
+            "Calm Energy",
+            "Antioxidant"
+        ],
+        "price": 27.5,
+        "reviews": [
+            "Vibrant green color and extremely smooth taste. Worth the price."
+        ]
+    },
+    {
+        "id": 19,
+        "product_name": "Caffeine-Free Focus Pre-Workout",
+        "category": "Pre-Workout",
+        "features": [
+            "Stimulant-Free",
+            "Nootropic Blend",
+            "Sugar-Free"
+        ],
+        "price": 38.0,
+        "reviews": [
+            "Perfect for late night gym sessions without ruining my sleep."
+        ]
+    },
+    {
+        "id": 20,
+        "product_name": "Organic Brown Rice Protein",
+        "category": "Plant Protein",
+        "features": [
+            "Vegan",
+            "Hypoallergenic",
+            "Organic"
+        ],
+        "price": 28.99,
+        "reviews": [
+            "Easy on the stomach compared to whey protein. Love it."
+        ]
+    },
+    {
+        "id": 21,
+        "product_name": "Vegan Algae-Based Omega-3",
+        "category": "Omega-3",
+        "features": [
+            "Vegan",
+            "Sustainable",
+            "Brain Health"
+        ],
+        "price": 29.99,
+        "reviews": [
+            "Love that it's plant-based and still provides high DHA/EPA levels."
+        ]
+    },
+    {
+        "id": 22,
+        "product_name": "Trace Minerals Liquid Drops",
+        "category": "Mineral Blend",
+        "features": [
+            "Ionic Minerals",
+            "Unflavored",
+            "Vegan"
+        ],
+        "price": 23.5,
+        "reviews": [
+            "I add a few drops to my water every morning. Feel great."
+        ]
+    },
+    {
+        "id": 23,
+        "product_name": "Vitamin D3 + K2 Liposomal Complex",
+        "category": "Vitamins",
+        "features": [
+            "Bone Strength",
+            "High Absorption",
+            "Non-GMO"
+        ],
+        "price": 19.95,
+        "reviews": [
+            "Essential combination for bone health. My lab results improved."
+        ]
+    },
+    {
+        "id": 24,
+        "product_name": "Raw Organic Cacao Powder",
+        "category": "Superfoods",
+        "features": [
+            "Organic",
+            "Flavonoid Rich",
+            "Energy Booster"
+        ],
+        "price": 16.5,
+        "reviews": [
+            "Amazing rich chocolate flavor for healthy baking and smoothies."
+        ]
+    },
+    {
+        "id": 25,
+        "product_name": "Beta-Alanine Endurance Booster",
+        "category": "Pre-Workout",
+        "features": [
+            "Endurance Boost",
+            "Pure Powder",
+            "Sugar-Free"
+        ],
+        "price": 21.99,
+        "reviews": [
+            "Helps me squeeze out those last few reps. Love the tingling sensation!"
+        ]
+    },
+    {
+        "id": 26,
+        "product_name": "Organic Pumpkin Seed Protein",
+        "category": "Plant Protein",
+        "features": [
+            "Vegan",
+            "Organic",
+            "Nutrient Dense"
+        ],
+        "price": 32.0,
+        "reviews": [
+            "A fantastic whole-food protein source. Very clean ingredients."
+        ]
+    },
+    {
+        "id": 27,
+        "product_name": "Cold-Pressed Flaxseed Oil 1000mg",
+        "category": "Omega-3",
+        "features": [
+            "Plant Omega",
+            "Organic",
+            "Skin Health"
+        ],
+        "price": 14.5,
+        "reviews": [
+            "Excellent plant-derived omega source. My skin looks glowing."
+        ]
+    },
+    {
+        "id": 28,
+        "product_name": "Calcium & Magnesium Bone Blend",
+        "category": "Mineral Blend",
+        "features": [
+            "Bone Support",
+            "Gluten-Free",
+            "Daily Essentials"
+        ],
+        "price": 17.0,
+        "reviews": [
+            "Highly absorbable forms of minerals. Gentle on the stomach."
+        ]
+    },
+    {
+        "id": 29,
+        "product_name": "CoQ10 Cellular Energy Softgels",
+        "category": "Vitamins",
+        "features": [
+            "Energy Booster",
+            "Heart Health",
+            "Antioxidant"
+        ],
+        "price": 33.99,
+        "reviews": [
+            "Gives me sustained cellular energy throughout the day."
+        ]
+    },
+    {
+        "id": 30,
+        "product_name": "Freeze-Dried Acai Berry Powder",
+        "category": "Superfoods",
+        "features": [
+            "Organic",
+            "Antioxidant",
+            "Vegan"
+        ],
+        "price": 25.99,
+        "reviews": [
+            "Perfect for making acai bowls at home. Tastes fresh and tart."
+        ]
+    }
+]
