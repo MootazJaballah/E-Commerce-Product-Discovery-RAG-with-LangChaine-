@@ -1,13 +1,10 @@
 langchain
-openai
 python-dotenv
-langchain-openai
 langchain-community
 langchain-chroma
-pypdf
 langchain-text-splitters
 langchain-classic
 langchain-core
-langchain-google-genai
 jq
 langchain_ollama
+streamlit
